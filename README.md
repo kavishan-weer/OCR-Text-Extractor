@@ -24,12 +24,12 @@ A web-based application that extracts text from PDF files using OCR (Optical Cha
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/pdf-text-extractor.git
+https://github.com/kavishan-weer/OCR-Text-Extractor/tree/main
 ```
 
 2. Open the project folder:
 ```bash
-cd pdf-text-extractor
+cd OCR-Text-Extractor
 ```
 
 3. Open `index.html` in a web browser or serve it using a local server.
