@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Text Extractor</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@2.1.2/dist/tesseract.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>PDF Text Extractor</h1>
+            <p>Upload PDFs and extract text using advanced OCR technology</p>
+        </div>
+
+        <div class="content">
+            <div class="upload-section" id="uploadSection">
+                <h3 style="margin-bottom: 15px; color: #475569;">Choose PDF File</h3>
+                <input type="file" id="fileInput" class="file-input" accept=".pdf" />
+                <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+                    Select PDF File
+                </button>
+                <p style="color: #6b7280;">Or drag and drop a PDF file here</p>
+            </div>
+
+            <div class="progress-container" id="progressContainer">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="status" id="status">Initializing...</div>
+            </div>
+
+            <div class="results-section" id="resultsSection">
+                <h3 style="margin-bottom: 20px; color: #1e293b;">Extraction Results</h3>
+                <div id="pagesContainer"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
